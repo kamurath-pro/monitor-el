@@ -1,3 +1,4 @@
+
 import React from 'react';
 import { CampaignStatus } from '../types';
 import { CheckCircle2, AlertCircle, PauseCircle, XCircle, AlertTriangle, CreditCard } from 'lucide-react';
@@ -16,7 +17,7 @@ export const StatusBadge: React.FC<StatusBadgeProps> = ({ status }) => {
       );
     case CampaignStatus.PAUSED:
       return (
-        <span className="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-slate-500/10 text-slate-400 border border-slate-500/20">
+        <span className="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-slate-800 text-slate-400 border border-slate-700">
           <PauseCircle className="w-3 h-3 mr-1" /> Pausado
         </span>
       );
@@ -28,13 +29,13 @@ export const StatusBadge: React.FC<StatusBadgeProps> = ({ status }) => {
       );
     case CampaignStatus.REJECTED:
       return (
-        <span className="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-red-900/20 text-red-500 border border-red-500/20">
+        <span className="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-red-500/10 text-red-400 border border-red-500/20">
           <XCircle className="w-3 h-3 mr-1" /> Rejeitado
         </span>
       );
     case CampaignStatus.PAYMENT_ISSUE:
       return (
-        <span className="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-rose-950/40 text-rose-500 border border-rose-500/40 animate-pulse">
+        <span className="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-rose-500/10 text-rose-400 border border-rose-500/20 animate-pulse">
           <CreditCard className="w-3 h-3 mr-1" /> Pagamento
         </span>
       );
